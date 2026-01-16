@@ -1,0 +1,105 @@
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shop Gallery - Andalib Mobiles</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #ff6b00, #ff4500, #ff8c00, #ff6347);
+            color: #fff;
+            min-height: 100vh;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.6);
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .gallery-item {
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: all 0.35s ease;
+            backdrop-filter: blur(4px);
+        }
+        .gallery-item:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 4px solid rgba(255, 165, 0, 0.6);
+        }
+        .caption {
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1em;
+            background: rgba(0,0,0,0.3);
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mobile Shop Gallery</h1>
+        <p>Latest Smartphones & Accessories</p>
+    </header>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="https://content.jdmagicbox.com/comp/rajsamand/h8/9999p2952.2952.221227180803.h7h8/catalogue/-5cfun0zwwe.jpg" alt="Mobile shop interior with OPPO displays">
+            <div class="caption">OPPO F Series & Latest Models Section</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://content.jdmagicbox.com/comp/rajsamand/u8/9999p2952.2952.230831200336.z3u8/catalogue/0ndtzh1tcalecm1-l657dq72o0.jpg" alt="Mobile store counter and promotions">
+            <div class="caption">Counter with PhonePe, Promotions & Offers</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://content.jdmagicbox.com/v2/comp/madurai/f5/0452px452.x452.140627204548.t1f5/catalogue/cell-park-madurai-ho-madurai-mobile-phone-dealers-vn04puukhh.jpg" alt="Vibrant mobile shop display">
+            <div class="caption">Branded Phones Showcase Area</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://content.jdmagicbox.com/v2/comp/delhi/c5/011pxx11.xx11.210121165257.y9c5/catalogue/phone-zone-2-0-dwarka-sector-7-delhi-phone-repair-and-services-7lmqf73j2r.jpg" alt="Modern mobile store in Delhi">
+            <div class="caption">Premium Collection & Accessories Zone</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=124037253719034" alt="Busy mobile shop with many customers">
+            <div class="caption">Customer Friendly Mobile Store View</div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://content.jdmagicbox.com/v2/comp/delhi/r4/011pxx11.xx11.210820142937.k1r4/catalogue/n-s-telecom-model-town-3-delhi-mobile-phone-dealers-samsung-9i3s7qeiaf.jpg" alt="Samsung focused mobile shop section">
+            <div class="caption">Samsung & Other Brands Display</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Andalib Mobiles - Delhi</p>
+    </footer>
+</body>
+</html>
